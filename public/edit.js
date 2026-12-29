@@ -1,13 +1,13 @@
 /* edit.js: the forms. Each opens over what stands, checks what was typed, and writes one commit. A new record's id is made as its
  * form opens, so a save sent twice (a phone that lost its signal half way) is one record, never two. */
-import * as S from "./store.js?v=6e683a281572";
-import * as M from "./model.js?v=6e683a281572";
-import { newId } from "./crypto.js?v=6e683a281572";
-import { h, $, pill, toast, notice, amount } from "./dom.js?v=6e683a281572";
-import { form, reader, asMoney, sheet, shut, here } from "./sheet.js?v=6e683a281572";
-import { tell, words } from "./say.js?v=6e683a281572";
-import { statement } from "./statement.js?v=6e683a281572";
-import { today, ownerName, statements, rules, period } from "./places.js?v=6e683a281572";
+import * as S from "./store.js?v=be1ecb2d3b59";
+import * as M from "./model.js?v=be1ecb2d3b59";
+import { newId } from "./crypto.js?v=be1ecb2d3b59";
+import { h, $, pill, toast, notice, amount } from "./dom.js?v=be1ecb2d3b59";
+import { form, reader, asMoney, sheet, shut, here } from "./sheet.js?v=be1ecb2d3b59";
+import { tell, words } from "./say.js?v=be1ecb2d3b59";
+import { statement } from "./statement.js?v=be1ecb2d3b59";
+import { today, ownerName, statements, rules, period } from "./places.js?v=be1ecb2d3b59";
 
 let after = () => {}, redraw = () => {};
 export const wireEdits = (f, g) => { after = f; redraw = g; };

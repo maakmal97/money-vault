@@ -1,7 +1,7 @@
 /* layout.js: what the words of a bank's PDF mean, by where they stand. It makes the same table a CSV gives (csv.js reads it on from
  * there), and what it cannot tell it says, never fills in: a year that is not in the file, a column with no name, an amount whose way
  * nothing proves. Pure: the words come in, nothing else is read. */
-import { parseMoney, isDay, daysBetween, endOf } from "./model.js?v=6e683a281572";
+import { parseMoney, isDay, daysBetween, endOf } from "./model.js?v=be1ecb2d3b59";
 
 const MON = { JAN: 1, FEB: 2, MAR: 3, MAC: 3, APR: 4, MAY: 5, MEI: 5, JUN: 6, JUL: 7, JULAI: 7, AUG: 8, OGO: 8, OGOS: 8, SEP: 9, SEPT: 9, OCT: 10, OKT: 10, NOV: 11, DEC: 12, DIS: 12,
   JANUARY: 1, JANUARI: 1, FEBRUARY: 2, FEBRUARI: 2, MARCH: 3, APRIL: 4, JUNE: 6, JULY: 7, AUGUST: 8, SEPTEMBER: 9, OCTOBER: 10, OKTOBER: 10, NOVEMBER: 11, DECEMBER: 12, DISEMBER: 12 };

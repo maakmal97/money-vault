@@ -1,13 +1,13 @@
 /* app.js: the session. Which screen stands, when the vault locks, and nothing of what it holds. */
-import * as S from "./store.js?v=6e683a281572";
-import { h, icon, circle, notice, pill, toast, $ } from "./dom.js?v=6e683a281572";
-import { lockScreen, setupScreen, holding, cutShort } from "./gate.js?v=6e683a281572";
-import { accountsPlace, cardsPlace, loansPlace, statementsPlace, analysisPlace } from "./places.js?v=6e683a281572";
-import { settingsPlace } from "./settings.js?v=6e683a281572";
-import { wireSheet, shut, draft } from "./sheet.js?v=6e683a281572";
-import { wireEdits, reopen } from "./edit.js?v=6e683a281572";
-import { forget } from "./bring.js?v=6e683a281572";
-import { words } from "./say.js?v=6e683a281572";
+import * as S from "./store.js?v=be1ecb2d3b59";
+import { h, icon, circle, notice, pill, toast, $ } from "./dom.js?v=be1ecb2d3b59";
+import { lockScreen, setupScreen, holding, cutShort } from "./gate.js?v=be1ecb2d3b59";
+import { accountsPlace, cardsPlace, loansPlace, statementsPlace, analysisPlace } from "./places.js?v=be1ecb2d3b59";
+import { settingsPlace } from "./settings.js?v=be1ecb2d3b59";
+import { wireSheet, shut, draft } from "./sheet.js?v=be1ecb2d3b59";
+import { wireEdits, reopen } from "./edit.js?v=be1ecb2d3b59";
+import { forget } from "./bring.js?v=be1ecb2d3b59";
+import { words } from "./say.js?v=be1ecb2d3b59";
 
 const IDLE = 5 * 60 * 1000, COPYING = 20 * 60 * 1000, AWAY = 60 * 1000;
 const PLACES = { accounts: accountsPlace, cards: cardsPlace, loans: loansPlace, statements: statementsPlace, analysis: analysisPlace };

@@ -1,14 +1,14 @@
 /* settings.js: the ways in, the copies, what was changed or deleted, the sorting rules, and out. */
-import * as S from "./store.js?v=6e683a281572";
-import * as K from "./passkey.js?v=6e683a281572";
-import * as G from "./gate.js?v=6e683a281572";
-import { h, icon, pill, toast, list, row, quiet, basis, notice, empty, plate, plateRow } from "./dom.js?v=6e683a281572";
-import { words as said } from "./say.js?v=6e683a281572";
-import { sheet, shut, here } from "./sheet.js?v=6e683a281572";
-import { offer, rulesTo } from "./edit.js?v=6e683a281572";
-import { showDay, dayOf } from "./model.js?v=6e683a281572";
-import { rules, ownerName, period } from "./places.js?v=6e683a281572";
-import { bring } from "./bring.js?v=6e683a281572";
+import * as S from "./store.js?v=be1ecb2d3b59";
+import * as K from "./passkey.js?v=be1ecb2d3b59";
+import * as G from "./gate.js?v=be1ecb2d3b59";
+import { h, icon, pill, toast, list, row, quiet, basis, notice, empty, plate, plateRow } from "./dom.js?v=be1ecb2d3b59";
+import { words as said } from "./say.js?v=be1ecb2d3b59";
+import { sheet, shut, here } from "./sheet.js?v=be1ecb2d3b59";
+import { offer, rulesTo } from "./edit.js?v=be1ecb2d3b59";
+import { showDay, dayOf } from "./model.js?v=be1ecb2d3b59";
+import { rules, ownerName, period } from "./places.js?v=be1ecb2d3b59";
+import { bring } from "./bring.js?v=be1ecb2d3b59";
 
 const group = (head, rows, foot) => h("div", { class: "amb-settings" }, h("h2", { class: "amb-settings__head" }, head), h("ul", { class: "amb-settings__list" }, rows.filter(Boolean).map((x) => h("li", null, x))), foot ? h("p", { class: "amb-settings__foot" }, foot) : null);
 const opens = (name, value, click) => h("button", { type: "button", class: "amb-setting", click }, h("span", { class: "amb-setting__name" }, name), value ? h("span", { class: "amb-setting__value" }, value) : null, icon("next", "amb-icon--sm"));

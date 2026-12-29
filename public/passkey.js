@@ -3,7 +3,7 @@
  *
  * A password manager that gives no PRF may still be used, where he says so: the secret is then the passkey's user id, 64 random bytes
  * that only it holds and gives back after the same face or finger. It is sent nowhere. Such a way in is marked by: "id". */
-import { random, b64e, b64d } from "./crypto.js?v=6e683a281572";
+import { random, b64e, b64d } from "./crypto.js?v=be1ecb2d3b59";
 
 const url = (u8) => b64e(new Uint8Array(u8)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 const from = (s) => b64d(s.replace(/-/g, "+").replace(/_/g, "/"));

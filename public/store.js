@@ -3,8 +3,8 @@
  * Plain data lives in `S` and nowhere else: never in localStorage, never in a cache, never in an address. What this device
  * keeps between visits is one line per vault, the number and digest of the newest index it has seen, so an older copy served
  * back is noticed. lock() drops every key and every record. */
-import * as C from "./crypto.js?v=6e683a281572";
-import { pack, unpack } from "./backup.js?v=6e683a281572";
+import * as C from "./crypto.js?v=be1ecb2d3b59";
+import { pack, unpack } from "./backup.js?v=be1ecb2d3b59";
 
 export class Fault extends Error { constructor(code, detail) { super(code); this.code = code; this.detail = detail; } }
 

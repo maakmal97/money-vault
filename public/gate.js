@@ -1,12 +1,12 @@
 /* gate.js: everything that stands before an open vault: making it, bringing it back, unlocking it. */
-import * as S from "./store.js?v=6e683a281572";
-import * as K from "./passkey.js?v=6e683a281572";
-import { random, cleanWords, drawWords, paperText, paperBytes } from "./crypto.js?v=6e683a281572";
-import { WORDS } from "./words.js?v=6e683a281572";
-import { h, icon, pill, plate, plateRow, toast, notice, list, row, $ } from "./dom.js?v=6e683a281572";
-import { words as said } from "./say.js?v=6e683a281572";
-import { showDay } from "./model.js?v=6e683a281572";
-import { sheet, shut, busy, here } from "./sheet.js?v=6e683a281572";
+import * as S from "./store.js?v=be1ecb2d3b59";
+import * as K from "./passkey.js?v=be1ecb2d3b59";
+import { random, cleanWords, drawWords, paperText, paperBytes } from "./crypto.js?v=be1ecb2d3b59";
+import { WORDS } from "./words.js?v=be1ecb2d3b59";
+import { h, icon, pill, plate, plateRow, toast, notice, list, row, $ } from "./dom.js?v=be1ecb2d3b59";
+import { words as said } from "./say.js?v=be1ecb2d3b59";
+import { showDay } from "./model.js?v=be1ecb2d3b59";
+import { sheet, shut, busy, here } from "./sheet.js?v=be1ecb2d3b59";
 
 const hero = (glyph, title, sub) => h("header", { class: "amb-hero amb-mesh vault-front" }, h("span", { class: "amb-glyph" }, icon(glyph)), h("h1", { class: "amb-hero__title", id: "top", tabindex: "-1" }, title), sub ? h("p", { class: "amb-hero__sub" }, sub) : null);
 const hint = (t) => h("p", { class: "amb-field__hint" }, t);

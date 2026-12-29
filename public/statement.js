@@ -1,17 +1,17 @@
 /* statement.js: the statement's form. A bank's CSV or PDF is read here, on the device; what was read is shown line by line and held
  * against the statement's own figures, and lines out of a PDF are saved only once he has said they are right. Whatever could not be
  * told (a year, a column, which way a line went, which of two accounts) is asked, never filled in. */
-import * as S from "./store.js?v=6e683a281572";
-import * as M from "./model.js?v=6e683a281572";
-import * as CSV from "./csv.js?v=6e683a281572";
-import { wordsOf } from "./pdf.js?v=6e683a281572";
-import { layout, settle } from "./layout.js?v=6e683a281572";
-import { newId } from "./crypto.js?v=6e683a281572";
-import { h, icon, pill, toast, notice, basis, table, list, row, amount } from "./dom.js?v=6e683a281572";
-import { form, reader, asMoney, here } from "./sheet.js?v=6e683a281572";
-import { tell, words } from "./say.js?v=6e683a281572";
-import { put, clean, standing, opened, note } from "./edit.js?v=6e683a281572";
-import { today, statements, period } from "./places.js?v=6e683a281572";
+import * as S from "./store.js?v=be1ecb2d3b59";
+import * as M from "./model.js?v=be1ecb2d3b59";
+import * as CSV from "./csv.js?v=be1ecb2d3b59";
+import { wordsOf } from "./pdf.js?v=be1ecb2d3b59";
+import { layout, settle } from "./layout.js?v=be1ecb2d3b59";
+import { newId } from "./crypto.js?v=be1ecb2d3b59";
+import { h, icon, pill, toast, notice, basis, table, list, row, amount } from "./dom.js?v=be1ecb2d3b59";
+import { form, reader, asMoney, here } from "./sheet.js?v=be1ecb2d3b59";
+import { tell, words } from "./say.js?v=be1ecb2d3b59";
+import { put, clean, standing, opened, note } from "./edit.js?v=be1ecb2d3b59";
+import { today, statements, period } from "./places.js?v=be1ecb2d3b59";
 
 const MAX_FILE = 19 * 1024 * 1024, KEPT = " It will be kept with the statement, sealed. ", BY_HAND = "Add the bank's CSV, or save it with its figures and type its lines after.";
 const UNREAD = {

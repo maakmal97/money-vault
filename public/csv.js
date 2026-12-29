@@ -1,6 +1,6 @@
 /* csv.js: a bank's own CSV read on the device. It guesses which column is which and says so; the page shows the guess beside the
  * first lines, and he changes what is wrong before anything is kept. Reads nothing but the text it is given. */
-import { parseMoney, isDay } from "./model.js?v=6e683a281572";
+import { parseMoney, isDay } from "./model.js?v=be1ecb2d3b59";
 
 /** Rows of cells. Quotes, doubled quotes, line breaks inside quotes; the comma, semicolon or tab that the first lines use most. */
 export function rows(text) {

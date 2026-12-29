@@ -1,16 +1,16 @@
 /* bring.js: a pack, on the screen. What is in it is shown record by record against what the vault holds; the ones he leaves in go into it in
  * one write. Its statements are then opened one at a time in the statement's own form, where he holds the lines against the PDF.
  * The pack is held in memory only, and forgotten when the vault locks: what is done is told from the vault itself, so it can be chosen again. */
-import * as S from "./store.js?v=6e683a281572";
-import * as M from "./model.js?v=6e683a281572";
-import * as P from "./pack.js?v=6e683a281572";
-import { newId } from "./crypto.js?v=6e683a281572";
-import { h, icon, pill, toast, notice, basis, list, row, quiet, plate, plateRow, amount } from "./dom.js?v=6e683a281572";
-import { sheet, shut, here } from "./sheet.js?v=6e683a281572";
-import { words } from "./say.js?v=6e683a281572";
-import { account, card, loan, refresh } from "./edit.js?v=6e683a281572";
-import { statement } from "./statement.js?v=6e683a281572";
-import { today, statements } from "./places.js?v=6e683a281572";
+import * as S from "./store.js?v=be1ecb2d3b59";
+import * as M from "./model.js?v=be1ecb2d3b59";
+import * as P from "./pack.js?v=be1ecb2d3b59";
+import { newId } from "./crypto.js?v=be1ecb2d3b59";
+import { h, icon, pill, toast, notice, basis, list, row, quiet, plate, plateRow, amount } from "./dom.js?v=be1ecb2d3b59";
+import { sheet, shut, here } from "./sheet.js?v=be1ecb2d3b59";
+import { words } from "./say.js?v=be1ecb2d3b59";
+import { account, card, loan, refresh } from "./edit.js?v=be1ecb2d3b59";
+import { statement } from "./statement.js?v=be1ecb2d3b59";
+import { today, statements } from "./places.js?v=be1ecb2d3b59";
 
 let held = null;      /* {made, items (each with the id it would be kept under), pdfs, dropped, out: Set of items left out, tap, pass, busy, said} */
 export const forget = () => { held = null; };
