@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Money Vault</title>
+<meta name="build" content="">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Money Vault">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./manifest.webmanifest" crossorigin="use-credentials">
+<link rel="icon" href="./favicon-tab.png" type="image/png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./app.css">
+<link rel="stylesheet" href="./ambient.css">
+<script src="./ambient.js" defer></script>
+<script type="module" src="./app.js"></script>
+</head>
+<body class="amb">
+<!-- sprite -->
+<div class="amb-shell amb-shell--rail amb-shell--work" id="shell" data-mood="slate">
+<div class="amb-appbar" id="bar" hidden></div>
+<main class="amb-screen" id="screen" data-amb-version="v0.0.0"><p class="amb-empty" role="status">Opening</p></main>
+<div class="amb-dock" id="dock" hidden><nav class="amb-tabbar" aria-label="Places">
+<a class="amb-tab" href="#/accounts"><svg class="amb-icon" aria-hidden="true"><use href="#amb-bank"/></svg><span>Accounts</span></a>
+<a class="amb-tab" href="#/cards"><svg class="amb-icon" aria-hidden="true"><use href="#amb-card"/></svg><span>Cards</span></a>
+<a class="amb-tab" href="#/loans"><svg class="amb-icon" aria-hidden="true"><use href="#amb-home"/></svg><span>Loans</span></a>
+<a class="amb-tab" href="#/statements"><svg class="amb-icon" aria-hidden="true"><use href="#amb-doc"/></svg><span>Statements</span></a>
+<a class="amb-tab" href="#/analysis"><svg class="amb-icon" aria-hidden="true"><use href="#amb-chart"/></svg><span>Analysis</span></a>
+</nav></div>
+</div>
+<dialog class="amb-sheet" id="sheet" aria-labelledby="sheet-title"></dialog>
+<div class="amb-toast" data-amb-toast popover="manual" aria-hidden="true"><span class="amb-toast__dot"></span><span class="amb-toast__text"></span></div>
+</body>
+</html>

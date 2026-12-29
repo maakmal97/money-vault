@@ -1,0 +1,34 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	// THE NAME IS FOR LIFE. It is the first label of the address, and a passkey belongs to the address it was made on:
+	// rename this Worker and every passkey stops opening the vault. It is a random string because it is public in DNS terms.
+	"name": "x87b01wgr8e4",
+	"main": "src/worker.js",
+	"compatibility_date": "2026-08-08",
+	"workers_dev": true,
+	// A version's own preview address would stand outside the Access application, so there are none.
+	"preview_urls": false,
+	"assets": {
+		"directory": "./public",
+		"binding": "ASSETS",
+		"not_found_handling": "none",
+		// The Worker checks who is asking before any file is served, the page's own included.
+		"run_worker_first": true
+	},
+	"d1_databases": [
+		{ "binding": "DB", "database_name": "qr_vault", "database_id": "b3e8752a-7984-4b99-99bb-84029309c18f", "migrations_dir": "migrations" }
+	],
+	"r2_buckets": [
+		{ "binding": "FILES", "bucket_name": "qr-vault" },
+		// the second copy of every file and every nightly copy, in another part of the world
+		{ "binding": "SECOND", "bucket_name": "qr-vault-second" }
+	],
+	// Once a night (18:17 UTC): old versions pruned, unused files dropped, the night's sealed copy written.
+	"triggers": { "crons": ["17 18 * * *"] },
+	// The Access team, the Access application's audience tag and the one address let in. They are Worker secrets, so that no file holds
+	// them. A deploy stops where one has not been set, and the Worker refuses every request while one is missing or empty.
+	"secrets": {
+		"required": ["VAULT_TEAM", "VAULT_AUD", "VAULT_OWNER"]
+	},
+	"observability": { "enabled": true }
+}
