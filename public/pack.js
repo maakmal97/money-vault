@@ -6,7 +6,7 @@
  *  `tail` is the last figures of a number that is not known whole; `out` leaves the item out until he says otherwise
  *
  * No page and no store here, so the suite runs these very lines. */
-import * as M from "./model.js?v=6e683a281572";
+import * as M from "./model.js?v=be1ecb2d3b59";
 
 const MAGIC = "QVP1", te = new TextEncoder(), td = new TextDecoder("utf-8", { fatal: true }), MOST = 19 * 1024 * 1024, KINDS = ["account", "card", "loan"];
 export function make({ made, items, pdfs = [] }, files = []) {

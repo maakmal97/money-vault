@@ -1,7 +1,7 @@
 /* sheet.js: the one sheet, and the forms that stand in it. A form that has been typed in is never lost to a stray tap: shutting it
  * asks first, and the vault locking keeps it, sealed, for after the unlock (app.js asks for draft()). */
-import { h, $, icon, pill, notice } from "./dom.js?v=6e683a281572";
-import { parseMoney, money, isDay } from "./model.js?v=6e683a281572";
+import { h, $, icon, pill, notice } from "./dom.js?v=be1ecb2d3b59";
+import { parseMoney, money, isDay } from "./model.js?v=be1ecb2d3b59";
 
 let now = null;   /* {dirty(), values(), draft, done} of what is open */
 

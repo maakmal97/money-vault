@@ -4,7 +4,7 @@
  * fetched only when a PDF is chosen. It runs in this page: the policy allows no worker made from a string, no eval and no address but
  * this one, so nothing in a hostile file can run or be sent. No password and no word of the file is kept. */
 let engine = null;
-const load = () => (engine = engine || (async () => { await import("./pdfworker.js?v=6e683a281572"); return import("./pdfengine.js?v=6e683a281572"); })().catch((e) => { engine = null; throw e; }));
+const load = () => (engine = engine || (async () => { await import("./pdfworker.js?v=be1ecb2d3b59"); return import("./pdfengine.js?v=be1ecb2d3b59"); })().catch((e) => { engine = null; throw e; }));
 const PAGES = 80;
 export class Unread extends Error { constructor(why) { super(why); this.why = why; } }
 

@@ -1,6 +1,6 @@
 {
   "name": "qr-vault",
-  "version": "1.4.10",
+  "version": "1.5.0",
   "private": true,
   "description": "Money Vault, the finance vault: sealed on the device, stored where nobody can read it",
   "type": "module",

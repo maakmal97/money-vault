@@ -1,6 +1,6 @@
 /* dom.js: the page is built of nodes, never of markup in a string, so nothing he types or a bank writes can become an element.
  * (The policy refuses it too: Trusted Types are required and none is allowed.) Every part here is Ambient's, by its own classes. */
-import { money, amount } from "./model.js?v=6e683a281572";
+import { money, amount } from "./model.js?v=be1ecb2d3b59";
 
 const SVG = "http://www.w3.org/2000/svg", DRAWN = new Set(["svg", "use", "g", "rect", "polyline"]);
 export function h(tag, attrs, ...kids) {

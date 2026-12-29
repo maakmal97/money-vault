@@ -1,10 +1,10 @@
 /* places.js: the five places. Each answers what its screen holds: {mood, title, kicker, list, record}. Nothing here seals, fetches
  * or keeps anything: it reads the open store and hands work to forms. */
-import * as S from "./store.js?v=6e683a281572";
-import * as M from "./model.js?v=6e683a281572";
-import * as F from "./edit.js?v=6e683a281572";
-import { waiting } from "./bring.js?v=6e683a281572";
-import { h, icon, pill, row, list, quiet, section, lede, notice, basis, empty, plate, plateRow, secret, table, chart, meterRow, chip, sum, initials, masked, ending, amount } from "./dom.js?v=6e683a281572";
+import * as S from "./store.js?v=be1ecb2d3b59";
+import * as M from "./model.js?v=be1ecb2d3b59";
+import * as F from "./edit.js?v=be1ecb2d3b59";
+import { waiting } from "./bring.js?v=be1ecb2d3b59";
+import { h, icon, pill, row, list, quiet, section, lede, notice, basis, empty, plate, plateRow, secret, table, chart, meterRow, chip, sum, initials, masked, ending, amount } from "./dom.js?v=be1ecb2d3b59";
 
 export const today = () => M.dayOf(new Date());
 const byName = (a, b) => a.data.name.localeCompare(b.data.name);
